@@ -11,3 +11,7 @@ Jogo da velha em que cada casa é conquistada num mini desafio de programação:
 
 Abra o site do GitHub Pages deste repositório, ou baixe `index.html` e abra no navegador.
 O workflow `.github/workflows/pages.yml` publica o jogo a cada push na `main`.
+
+## Créditos
+
+- Som de clique: "Interface Sounds" de [Kenney](https://www.kenney.nl) (CC0).
